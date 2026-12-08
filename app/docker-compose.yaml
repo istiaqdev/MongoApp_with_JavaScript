@@ -6,6 +6,8 @@ services:
       - 3000:3000
     depends_on:
       - mongodb
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
   mongodb:
     image: mongo
     ports:
