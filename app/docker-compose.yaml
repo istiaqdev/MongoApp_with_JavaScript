@@ -38,6 +38,7 @@ services:
       # this is used for the web url mongoexpress login credentials 
       - ME_CONFIG_BASICAUTH_USERNAME=root
       - ME_CONFIG_BASICAUTH_PASSWORD=123456
+      - ME_CONFIG_SITE_BASEURL=mongo-express
   watchtower:
     image: nickfedor/watchtower
     restart: always
